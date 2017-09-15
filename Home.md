@@ -1,4 +1,4 @@
-<pre>
+<pre style="word-wrap:break-word">
 Welcome to the ASP.NetMVC-razor-Example-TaskPlanner wiki!
 
 Using ASP.NET MVC with razor I am creating a task manager site to show case my Model View Control skills and build on them.
